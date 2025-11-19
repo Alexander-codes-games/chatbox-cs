@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Realtime Chat</title>
+  <style>
+    body { 
+      font-family: sans-serif; 
+      background: #cce7ff; 
+      display: flex; 
+      flex-direction: column; 
+      align-items: center; 
+      height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+    #messages { 
+      height: 350px; 
+      overflow-y: auto; 
+      width: 90%; 
+      border: 1px solid #ccc; 
+      padding: 10px; 
+      margin-bottom: 10px; 
+      background: white; 
+      border-radius: 8px;
+    }
+    .msg { padding: 5px; border-bottom: 1px solid #eee; }
+    .name { font-weight: bold; }
+    #inputContainer { width: 90%; display: flex; gap: 5px; margin-bottom: 10px; }
+    input { flex: 1; padding: 8px; border-radius: 5px; border: 1px solid #aaa; }
+    button { padding: 8px 15px; border-radius: 5px; border: none; background: #3399ff; color: white; cursor: pointer; }
+    button:hover { background: #007acc; }
+    #settings { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Realtime Chat</h1>
+  <div id="messages"></div>
+  
+  <div id="settings">
+    <input id="usernameInput" placeholder="Change username"/>
+    <button onclick="changeUsername()">Update Username</button>
+  </div>
+
+  <div id="inputContainer">
+    <input id="messageInput" placeholder="Type a message..."/>
+    <button onclick="sendMessage()">Send</button>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
